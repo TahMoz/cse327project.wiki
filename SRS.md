@@ -147,7 +147,7 @@ The product website is intended to be reliable, secure, and compatible with a wi
  - HTTPS encryption for secure data transmission.
  - SSL certificates, input validation, firewall compatibility, and login authentication protocols are in place.
 
-      3. Requirements
+       3. Requirements
 
 This section defines the complete set of requirements for the product-based software system for a clothing and footwear brand. These requirements are categorized into two main parts:
 
