@@ -8,16 +8,16 @@ The purpose of this Software Requirements Specification (SRS) document is to def
 
 This document is intended for the following stakeholders:
 
-Software Developers: To understand the required features, design decisions, and system interactions during implementation.
+  - Software Developers: To understand the required features, design decisions, and system interactions during implementation.
 
-Quality Assurance Team: To design test cases and ensure the platform functions as described.
+  - Quality Assurance Team: To design test cases and ensure the platform functions as described.
 
-Project Managers: To monitor progress and ensure alignment with the business goals and timeline.
+  - Project Managers: To monitor progress and ensure alignment with the business goals and timeline.
 
-UI/UX Designers: To create user-friendly interfaces based on user roles and flows.
+  - UI/UX Designers: To create user-friendly interfaces based on user roles and flows.
 
-Business Stakeholders and Investors: To validate that the product vision and business requirements are being fulfilled.
+  - Business Stakeholders and Investors: To validate that the product vision and business requirements are being fulfilled.
 
-System Administrators: To understand platform infrastructure and maintenance expectations.
+  - System Administrators: To understand platform infrastructure and maintenance expectations.
 
-Marketing and Sales Teams: To plan promotional strategies and user onboarding based on platform capabilities.
+  - Marketing and Sales Teams: To plan promotional strategies and user onboarding based on platform capabilities.
