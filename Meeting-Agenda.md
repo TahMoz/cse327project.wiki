@@ -1,4 +1,4 @@
-**Date/Location:**
+Date Time and Platform
 ***
 05-July-2025 at 12:30Pm in SAC307
 ***
