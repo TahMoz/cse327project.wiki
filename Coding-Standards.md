@@ -16,7 +16,6 @@ We have strictly followed the **PEP 8** standard across the entire project, incl
 
 - Use **4 spaces** per indentation level.
 
-![](https://www.notion.so/Coding-Standard-PEP-8-229a762add8c802e92f6e096f47ac7bc?source=copy_link#229a762add8c806ba4cdc2bfd3023a7a)
 
 ### 2.2 Maximum Line Length
 
