@@ -208,21 +208,21 @@ The system depends on external service providers, including:
 ### # 2.4.3 Device and Browser Compatibility
  The system must function on:
 
-> Desktop computers (Windows, macOS)
+* Desktop computers (Windows, macOS)
 
-> Tablets (Android, iOS)
+* Tablets (Android, iOS)
 
-> Smartphones (Android, iOS)
+* Smartphones (Android, iOS)
 
-> Supported browsers include:
+* Supported browsers include:
 
-> Latest versions of Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari
+* Latest versions of Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari
 
-> The system is not optimized for:
+* The system is not optimized for:
 
-> Older browsers such as Internet Explorer
+* Older browsers such as Internet Explorer
 
-> Devices with very low screen resolutions
+*  Devices with very low screen resolutions
 
 ### 2.4.4 Legal and Regulatory Constraints
 
