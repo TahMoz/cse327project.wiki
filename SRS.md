@@ -173,7 +173,7 @@ Compatible with:
 
 
 
-# 2.4 Constraints
+#  2.4 Constraints
 
 This section identifies the limitations that may affect the software's development, deployment, or operation. These constraints must be considered throughout the project lifecycle.
 
@@ -191,7 +191,7 @@ This section identifies the limitations that may affect the software's developme
 
 * Use of only open-source or licensed software components is allowed.
 
-### # 2.4.2 Third-Party Dependencies
+###  2.4.2 Third-Party Dependencies
 
 The system depends on external service providers, including:
 
@@ -205,7 +205,7 @@ The system depends on external service providers, including:
 
 * Changes in terms of service, downtime, or performance issues from these providers may disrupt related system features.
 
-### # 2.4.3 Device and Browser Compatibility
+###  2.4.3 Device and Browser Compatibility
  The system must function on:
 
 * Desktop computers (Windows, macOS)
