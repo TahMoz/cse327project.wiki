@@ -112,9 +112,7 @@ The Online Shopping Store allows users to register, log in, browse and filter pr
 - **Purpose:** Represents system users (customers or admins)
 
 ### Attributes
-<html>
-<body>
-<!--StartFragment-->
+
 Name | Type | Purpose
 -- | -- | --
 id | int | Primary Key
@@ -123,33 +121,19 @@ email | string | Unique login credential
 password | string | Hashed password
 role | string | 'user' or 'admin'
 
-
-<!-- notionvc: 444b8db7-c0ad-453d-b384-f2de8fc5aabf --><!--EndFragment-->
-</body>
-</html>
 Methods
-<html>
-<body>
-<!--StartFragment-->
 Name | Params | Purpose
 -- | -- | --
 register | name, email, password | Creates new user
 login | email, password | Authenticates user
 
 
-<!-- notionvc: 028b3a70-8a33-4803-bcd9-beed569b494c --><!--EndFragment-->
-</body>
-</html>
----
-
 ### Class: `Product`
 
 - **Purpose:** Products available in the store
 
 ### Attributes
-<html>
-<body>
-<!--StartFragment-->
+
 Name | Type | Purpose
 -- | -- | --
 id | int | Primary Key
@@ -158,33 +142,18 @@ price | float | Cost per unit
 stock | int | Available quantity
 description | string | Textual details
 
-
-<!-- notionvc: 8d4ee0ec-9654-4d6e-a486-6080a91c2018 --><!--EndFragment-->
-</body>
-</html>
 Methods
-<html>
-<body>
-<!--StartFragment-->
 Name | Params | Purpose
 -- | -- | --
 add_product | name, price, stock, desc | Adds product to database
 update_product | id, name, price, stock, desc | Updates product info
-
-
-<!-- notionvc: edeb8165-a7e2-4d25-82ba-b8615a503d58 --><!--EndFragment-->
-</body>
-</html>
----
 
 ### Class: `CartItem`
 
 - **Purpose:** Temporarily stores user’s selected items
 
 ### Attributes
-<html>
-<body>
-<!--StartFragment-->
+
 Name | Type | Purpose
 -- | -- | --
 id | int | Primary Key
@@ -192,32 +161,18 @@ user_id | int | FK to users
 product_id | int | FK to products
 quantity | int | Quantity selected
 
-
-<!-- notionvc: bd19c4c4-cbf5-4ca8-9f97-b714a6bb4e6c --><!--EndFragment-->
-</body>
-</html>
 ### Methods
-<html>
-<body>
-<!--StartFragment-->
+
 Name | Params | Purpose
 -- | -- | --
 add_to_cart | user_id, product_id, qty | Adds item to user cart
-
-
-<!-- notionvc: 806e4044-04d6-4ce0-bd6e-84fe2a713de0 --><!--EndFragment-->
-</body>
-</html>
----
 
 ### Class: `Order`
 
 - **Purpose:** Represents a placed order
 
 ### Attributes
-<html>
-<body>
-<!--StartFragment-->
+
 Name | Type | Purpose
 -- | -- | --
 id | int | Primary Key
@@ -225,23 +180,11 @@ user_id | int | FK to users
 total | float | Total cost
 date | date | Timestamp
 
-
-<!-- notionvc: c878fda0-8fa7-4f40-93a4-0834bf8b983d --><!--EndFragment-->
-</body>
-</html>
 Methods
-<html>
-<body>
-<!--StartFragment-->
+
 Name | Params | Return | Purpose
 -- | -- | -- | --
 create_order | user_id | bool | Confirms a new order
-
-
-<!-- notionvc: dcff6bd6-f01f-41d9-9734-a1a55bf7f160 --><!--EndFragment-->
-</body>
-</html>
----
 
 ## 8. Database Design
 
@@ -253,9 +196,7 @@ create_order | user_id | bool | Confirms a new order
 ### `users`
 
 - **Purpose:** Store customer/admin data
-<html>
-<body>
-<!--StartFragment-->
+
 Attribute | Type | Purpose
 -- | -- | --
 id | int(pk) | unique id
@@ -264,17 +205,10 @@ email | varchar | unique login email
 password | varchar | hashed password
 role | enum | 'user', 'admin'
 
-
-<!-- notionvc: a7ab3b8a-aa32-4410-850a-49cbb1b9ab63 --><!--EndFragment-->
-</body>
-</html>
-
 ### `products`
 
 - **Purpose:** Store product info
-<html>
-<body>
-<!--StartFragment-->
+
 Attribute | Type | Purpose
 -- | -- | --
 id | int(pk) | product id
@@ -283,16 +217,9 @@ price | float | cost
 stock | int | inventory count
 description | text | details
 
-
-<!-- notionvc: 2ad75104-6530-4e43-9cce-660ba0939aca --><!--EndFragment-->
-</body>
-</html>
 ### `cart_items`
 
 - **Purpose:** Temporary items in user's cart
-<html>
-<body>
-<!--StartFragment-->
 Attribute | Type | Purpose
 -- | -- | --
 id | int(pk) | cart item id
@@ -300,16 +227,10 @@ user_id | int(fk) | fk to user
 product_id | int(fk) | fk to product
 quantity | int | item quantity
 
-
-<!-- notionvc: 1d75fc40-b9a3-4440-bdb9-315a59a85965 --><!--EndFragment-->
-</body>
-</html>
 ### `orders`
 
 - **Purpose:** Finalized transactions
-<html>
-<body>
-<!--StartFragment-->
+
 Attribute | Type | Purpose
 -- | -- | --
 id | int(pk) | order id
@@ -317,28 +238,15 @@ user_id | int(fk) | buyer id
 total_price | float | order cost
 date | date | timestamp
 
-
-<!-- notionvc: f4104cb6-fa1a-4317-a03c-707381045e49 --><!--EndFragment-->
-</body>
-</html>
 ### `order_items`
 
 - **Purpose:** Items within each order
-<html>
-<body>
-<!--StartFragment-->
 Attribute | Type | Purpose
 -- | -- | --
 id | int(pk) | unique line item
 order_id | int(fk) | fk to user
 product_id | int(fk) | fk to product
 quantity | int | quantity purchased
-
-
-<!-- notionvc: 8f9e7e38-6a1d-4515-bbab-a8a1b49c6978 --><!--EndFragment-->
-</body>
-</html>
----
 
 ## 9. Security Design
 
