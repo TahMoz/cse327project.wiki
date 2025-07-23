@@ -271,3 +271,21 @@ quantity | int | quantity purchased
 - **Documentation**:
     - **Swagger**: Lists possible API errors
     - **Sphinx & MkDocs**: Describe error handling and logging approach
+
+# 11. Performance & Scalability
+
+* Indexing on FK fields
+
+* Lazy loading of product lists
+
+* Horizontal scaling possible with containers
+
+* Separate read/write DB in future phases
+
+# 12. Constraints and Assumptions
+
+* Localhost or basic VPS hosting
+
+* Email verification not required (optional)
+
+* Payment gateway mocked (no real transaction)
