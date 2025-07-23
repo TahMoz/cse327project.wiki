@@ -1,6 +1,6 @@
 **Project:** Online Shopping Store
 
-**Team Members:** [Insert Names]
+**Team Members:** [Fk,SSD,MM,TM,AA]
 
 **Tools:** Sphinx, MkDocs, Swagger
 
@@ -54,7 +54,7 @@ The Online Shopping Store allows users to register, log in, browse and filter pr
 
 * **Frontend:** HTML5, CSS3, JavaScript
 
-* **Backend:** Python (Django)
+* **Backend:** Python (Flask)
 
 * **Database:** MySQL
 
@@ -70,7 +70,7 @@ The Online Shopping Store allows users to register, log in, browse and filter pr
 
 # 4. Description of Design Components
 
-## 4.1 Server-Side (Django)
+## 4.1 Server-Side (Flask )
 
 * RESTful API
 
@@ -94,7 +94,7 @@ The Online Shopping Store allows users to register, log in, browse and filter pr
 # 5. High-Level Component Design
 
 * Component Dependencies
-* Frontend depends on Django API for data
+* Frontend depends on Flask API for data
 
 * Flask API depends on MySQL for data storage
 
