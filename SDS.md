@@ -191,6 +191,7 @@ create_order | user_id | bool | Confirms a new order
 ### 8.1 ER Diagram
 
 <img width="1100" height="850" alt="Untitled (6)" src="https://github.com/user-attachments/assets/0acc4de3-c202-491c-b530-5748c4e0b151" />
+
 ### 8.2 Tables
 
 ### `users`
