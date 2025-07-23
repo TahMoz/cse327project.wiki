@@ -104,8 +104,9 @@ The Online Shopping Store allows users to register, log in, browse and filter pr
 
 ## 6.1 UML Diagram
 
+<img width="1100" height="850" alt="Untitled (8)" src="https://github.com/user-attachments/assets/9d5fbc74-b25c-421d-b9a7-ec43e2966673" />
 
-## 7. Detailed Class Descriptions
+# 7. Detailed Class Descriptions
 
 ### Class: `User`
 
@@ -186,13 +187,13 @@ Name | Params | Return | Purpose
 -- | -- | -- | --
 create_order | user_id | bool | Confirms a new order
 
-## 8. Database Design
+# 8. Database Design
 
-### 8.1 ER Diagram
+## 8.1 ER Diagram
 
 <img width="1100" height="850" alt="Untitled (6)" src="https://github.com/user-attachments/assets/0acc4de3-c202-491c-b530-5748c4e0b151" />
 
-### 8.2 Tables
+## 8.2 Tables
 
 ### `users`
 
@@ -249,7 +250,7 @@ order_id | int(fk) | fk to user
 product_id | int(fk) | fk to product
 quantity | int | quantity purchased
 
-## 9. Security Design
+# 9. Security Design
 
 - **Authentication**: Uses **JWT** for secure user sessions (via Django REST Framework + JWT).
 - **Password Protection**: Passwords are **hashed using Django’s built-in `PBKDF2`** (or bcrypt if manually configured).
@@ -261,7 +262,7 @@ quantity | int | quantity purchased
     - **Swagger**: Documents API endpoints and security settings
     - **Sphinx & MkDocs**: Explain the authentication, roles, and data protection methods
 
-## 10. Error Handling & Logging
+# 10. Error Handling & Logging
 
 - **Common Errors**: Invalid login, out-of-stock items, form validation errors
 - **Logging**: Uses **Django’s built-in logging system** to track backend errors
