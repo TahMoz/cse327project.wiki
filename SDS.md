@@ -64,7 +64,7 @@ The Online Shopping Store allows users to register, log in, browse and filter pr
 
 * **Documentation:** MkDocs, Sphinx
 
-## 3.3 Component Interaction Diagram
+
 
 
 
