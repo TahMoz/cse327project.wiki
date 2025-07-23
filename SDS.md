@@ -39,7 +39,7 @@ Covers user registration/login, product browsing, cart functionality, order plac
 
 The Online Shopping Store allows users to register, log in, browse and filter products, add them to a cart, and place orders. Admin users manage products and view customer orders.
 
-## 2.1 System Block Diagram
+
 
 
 # 3. Architecture Design
