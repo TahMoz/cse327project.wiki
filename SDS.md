@@ -103,7 +103,7 @@ The Online Shopping Store allows users to register, log in, browse and filter pr
 # 6. Class Diagrams
 
 ## 6.1 UML Diagram
-<img width="1100" height="850" alt="Untitled (7)" src="https://github.com/user-attachments/assets/98e298ab-320f-4946-8ed9-cd0cd46f676a" />
+
 
 ## 7. Detailed Class Descriptions
 
