@@ -14,7 +14,7 @@ Fahad Sikder(FS) , Shadman Shakib Dip(SSD), Mahadi Mashnad(MM), Antara Alim Sark
 
 * Project: E-commerce Website. The project name is under consideration.
 * Documentation tools and coding standards will give the meeting agenda 2.
-* We will use the language Python and the framework Django for our project.
+* We will use the language Python and the framework Flask for our project.
 * We will be working on documentation tools and coding standards this week.
 
 # Actions
