@@ -5,7 +5,7 @@
 <img width="1121" height="659" alt="528985489_24201056956210895_1454229025228259342_n" src="https://github.com/user-attachments/assets/0a9b177e-b283-4023-b997-308e7d941277" />
 
 # 3.Sequence Diagram
-<img width="1004" height="1067" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/dd3364b0-26d3-4b3a-b46b-3fc2ebdbd7d2" />
+
 
 
 # 4.Database Schema
