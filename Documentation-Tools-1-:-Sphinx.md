@@ -28,6 +28,7 @@ click [Here ](https://www.youtube.com/watch?v=bwzoDuAnMy8)
 
 # Usage:
 > Source code
+
 Here are the source codes of three python files the we’ve created: main, summation and subtraction:
 
 ![main file](https://github.com/user-attachments/assets/611d8607-bf83-4931-9a4e-febd2d9e2fb8)
@@ -36,7 +37,7 @@ Here are the source codes of three python files the we’ve created: main, summa
 
 ![summation file](https://github.com/user-attachments/assets/fa70581c-b5a4-4792-96bf-6f4cf1964f7f)
 
-> Produced Documentation 
+ 
 
 
 
@@ -44,9 +45,19 @@ Here are the source codes of three python files the we’ve created: main, summa
 
 
 # Documentation for Test Files :
+You can follow the format shown in the previous section for each test case. To be more organized you can follow the steps given below:
 
 
 
+1.Add a short description, attributes list, and test cases list for the test class like below:
+
+![doctestfile1](https://github.com/user-attachments/assets/9418a899-cda3-4ac5-8e74-a63dd68c0756)
+
+
+2.Then for each test case add a single-line description like this:
+
+
+![doctestfile2](https://github.com/user-attachments/assets/b5128aac-75e9-4ccd-be71-013f552b8129)
 
 
 
