@@ -9,3 +9,4 @@
 
 # 4.Database Schema
 
+<img width="789" height="717" alt="database schema drawio" src="https://github.com/user-attachments/assets/48a32763-574c-4ecb-8fb8-f7d78508c901" />
