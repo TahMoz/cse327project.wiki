@@ -319,73 +319,68 @@ Non-Functional Requirements: These define the quality standards the system must 
 
 This section serves as a blueprint for the development team, quality assurance team, and stakeholders, ensuring that all expectations are clearly defined and can be validated through testing.
 
-## 3.1 Functional Requirements
+## 3.1 Functional Requirements (FR)
+Functional Requirement 1: User Registration and Login
+The system shall allow customers to create an account by providing necessary details (name, email, password) and log in securely to access their profile, orders, and shopping cart.
 
-The following functional requirements describe the features and behavior of the system. Each requirement is written in user story format, including confirmation criteria for validation.
+Functional Requirement 2: Admin Login
+The system shall allow administrators to log in with secure credentials to access the admin dashboard for platform management.
 
-  FR-1: User Registration and Login As a new user,
-I want to register and securely log in to the system,
-So that I can access my personal account, view orders, and manage my preferences.
-Confirmation: System must allow unique email-based registration, hashed password storage, and session-based login.
+Functional Requirement 3: Product Listing
+The system shall display all available products with details including name, category, size, price, stock status, and images.
 
-  FR-2: Product Browsing and Search As a shopper,
-I want to browse clothing and footwear products by category, size, color, and brand,
-So that I can easily find the items I’m interested in.
-Confirmation: Product catalog must support keyword-based search.
+Functional Requirement 4: Product Search and Filtering
+The system shall enable customers to search for products by keyword and filter results by category, price range, and size.
 
-  FR-3: Product Details View As a customer,
-I want to view detailed information about a product,
-So that I can understand its features, materials, availability, and customer reviews.
-Confirmation: Each product page must include images, size guide, stock status, price, and reviews.
+Functional Requirement 5: Add to Cart
+The system shall allow customers to add one or more products to their cart and view cart contents at any time.
 
-  FR-4: Add to Cart and Wishlist As a logged-in user,
-I want to add products to my cart or wishlist,
-So that I can purchase them later or keep track of my interests.
-Confirmation: System must persist cart and wishlist data even after user logout (for logged-in users).
+Functional Requirement 6: Checkout and Order Placement
+The system shall allow customers to review their cart, enter a delivery address, select a payment method (cash or card), and confirm their order.
 
-  FR-5: Online Checkout and Payment As a user with items in my cart,
-I want to proceed to checkout, enter shipping details, and make a payment,
-So that I can complete my purchase securely.
-Confirmation: Payment must be securely processed via third-party gateways (e.g., SSL secured Stripe or bKash).
+Functional Requirement 7: View Order History
+The system shall allow customers to view a history of their previous orders with details such as order date, items purchased, and delivery status.
 
-  FR-6: Order Tracking As a customer,
-I want to track the status of my orders,
-So that I know when to expect delivery.
-Confirmation: System should update status in real-time (e.g., processing, shipped, delivered).
+Functional Requirement 8: Product Review and Rating System
+The system shall allow customers to submit reviews and ratings for products they have purchased.
 
-  FR-7: Admin Product Management As an admin,
-I want to add, update, or remove products from the catalog,
-So that I can keep the product inventory up to date.
+Functional Requirement 9: Admin Product Management
+The system shall allow administrators to add, edit, and delete product listings, including updating prices and stock availability.
 
-  FR-8: Feedback and Review System As a buyer,
-I want to leave a review after purchasing a product,
-So that others can benefit from my experience.
-Confirmation: Review form becomes available only after order delivery confirmation.
+Functional Requirement 10: Admin Order Management
+The system shall allow administrators to view, update, and manage all customer orders.
+
+
 
 ## 3.2 Non-Functional Requirements
 
 These requirements specify the quality characteristics of the system. While they don’t define what the system does, they ensure the system performs well, securely, and reliably.
+Non-Functional Requirement 1: Security
+The system shall ensure secure handling of user data through encryption, secure authentication, and compliance with applicable data protection laws.
 
-   Performance: 
-      The system shall support up to 5,000 concurrent users with a maximum page load time under 2 seconds.
+Non-Functional Requirement 2: Performance
+The system shall load key pages (home, product listing, checkout) within 3 seconds under normal conditions.
 
-   Scalability:
-      The architecture must allow horizontal and vertical scaling to accommodate growth in user base and product data.
+Non-Functional Requirement 3: Usability
+The interface shall be user-friendly, intuitive, and responsive, ensuring smooth navigation on desktops, laptops, and mobile browsers.
 
-   Security:  
-   - User passwords shall be stored using strong hashing algorithm .
-   - Admin actions such as product edits, deletions, or refunds shall require verification or double-confirmation to prevent accidental changes.
-   - Login attempts shall be rate-limited and monitored for brute-force attack prevention.
-   - Logout and session timeout shall be enforced after a defined inactivity period.
-   - Session management must include timeout and re-authentication policies.
-   - Maintainability: The codebase should follow clean architecture principles with modular design, allowing easy updates and debugging.
+Non-Functional Requirement 4: Availability
+The system shall maintain at least 99% uptime to ensure consistent accessibility.
 
-Usability:
+Non-Functional Requirement 5: Scalability
+The system architecture shall support increased traffic, products, and transactions without major redesign.
 
-   - The interface shall be user-friendly and intuitive.
-   - Responsive design must ensure smooth use on mobile, tablet, and desktop devices.
+Non-Functional Requirement 6: Compatibility
+The platform shall be compatible with the latest versions of major web browsers including Chrome, Firefox, Edge, and Safari.
 
-   Localization: The system shall support at least English and if possible(Bengali) language options for a wider reach.
+Non-Functional Requirement 7: Maintainability
+The codebase shall follow clean coding and modular design principles to enable easy updates and bug fixes.
 
-   Compliance: The software shall comply with data privacy regulations such as GDPR, and local consumer protection laws, especially if expanded to                              
-      international markets.
+Non-Functional Requirement 8: Payment Security
+All card transactions shall be processed through secure, PCI-DSS-compliant payment gateways with SSL/TLS encryption.
+
+Non-Functional Requirement 9: Delivery Tracking Accuracy
+Order tracking information shall be updated in real-time to reflect accurate shipping status.
+
+Non-Functional Requirement 10: Platform Limitation
+The platform shall be web-based only, optimized for browser use without the need for a mobile application.
