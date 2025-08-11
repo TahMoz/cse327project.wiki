@@ -6,6 +6,7 @@
 
 # 3.Sequence Diagram
 
+<img width="1004" height="1067" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/a24f31e3-fe23-4b17-9d7c-21e7cf38e67e" />
 
 
 # 4.Database Schema
