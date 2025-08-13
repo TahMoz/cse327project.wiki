@@ -1,19 +1,19 @@
-# Title: ## User Registration
+# Title: User Registration
 As a new customer
 I want to create an account on Stepnwear
 So that I can browse products, add them to my cart, and place orders.
 
 Acceptance Criteria:
 
-Registration form must include name, email, password, and password confirmation.
+* Registration form must include name, email, password, and password confirmation.
 
-Email must be unique.
+* Email must be unique.
 
-Password must be securely hashed before saving.
+* Password must be securely hashed before saving.
 
-On successful registration, show a confirmation message and redirect to the login page.
+* On successful registration, show a confirmation message and redirect to the login page.
 
-On failure, display error messages (e.g., email already exists).
+* On failure, display error messages (e.g., email already exists).
 
 # Title: User Login
 As a registered customer
@@ -22,13 +22,13 @@ So that I can view my profile, browse products, and place orders.
 
 Acceptance Criteria:
 
-Login form must accept email and password.
+* Login form must accept email and password.
 
-If credentials are correct, generate and store a JWT token in the session.
+* If credentials are correct, generate and store a JWT token in the session.
 
-Redirect the user to the homepage or dashboard.
+* Redirect the user to the homepage or dashboard.
 
-If credentials are incorrect, display an error message.
+* If credentials are incorrect, display an error message.
 
 # Title: Admin Login
 As an administrator
@@ -37,13 +37,13 @@ So that I can manage products and view all orders.
 
 Acceptance Criteria:
 
-Admin login form must accept email and password.
+* Admin login form must accept email and password.
 
-Only users with isAdmin = true can access the admin dashboard.
+* Only users with isAdmin = true can access the admin dashboard.
 
-Successful login should redirect to the admin dashboard.
+* Successful login should redirect to the admin dashboard.
 
-Unauthorized users should see an error message if they try to log in as admin.
+* Unauthorized users should see an error message if they try to log in as admin.
 
 
 
