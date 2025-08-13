@@ -14,7 +14,7 @@ Fahad Sikder(FS) , Shadman Shakib Dip(SSD), Mahadi Mashnad(MM), Antara Alim Sark
 
 * Project: E-commerce Website. The project name is under consideration.
 * Documentation tools and coding standards will give the meeting agenda 2.
-* We will use the language Python and the framework Flask for our project.
+* We will use the language Python and the framework (Flask) for our project.
 * We will be working on documentation tools and coding standards this week.
 
 # Actions
@@ -802,11 +802,11 @@ table.MsoTableGrid
 
 Action | Members | Deadline
 -- | -- | --
-Documention Tool: Sphinx | FS | 14/7/2025
-Documention Tool: MkDocs | SSD | 14/7/2025
-Documention Tool: Swagger | MM | 14/7/2025
-Coding Standard 1:PEP 257 | AA | 14/7/2025
-Coding Standard 2:PEP 8 | TM | 14/7/2025
+Documention Tool: Sphinx | FS | 10/7/2025
+Documention Tool: MkDocs | SSD | 10/7/2025
+Documention Tool: Swagger | MM | 10/7/2025
+Coding Standard 1:PEP 257 | AA | 10/7/2025
+Coding Standard 2:PEP 8 | TM | 10/7/2025
 
 
 
@@ -815,5 +815,6 @@ Coding Standard 2:PEP 8 | TM | 14/7/2025
 
 </html>
 
+![Meeting MInute_1 update_page-0001](https://github.com/user-attachments/assets/11aa6a9e-d92f-4d0c-9ac8-d7b0873f5dcf)
 
-![](https://github.com/FahadSikdergit1/CSE-327-project/blob/main/WiKI_images/Meeting%20MInute_1_page-0001.jpg)
+
