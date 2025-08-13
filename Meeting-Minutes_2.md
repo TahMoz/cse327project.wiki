@@ -827,5 +827,8 @@ NO | Action | Members | Deadline
 
 </html>
 
+<img width="1241" height="1755" alt="meeting_minute_2" src="https://github.com/user-attachments/assets/4c426dde-5717-47a8-b421-fe4b2c377ef6" />
+
+
 
 
