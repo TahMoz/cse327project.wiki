@@ -150,11 +150,11 @@ Fully supported on the latest versions of:
 ### 2.3.4 Database and Backend
 Compatible with:
 
-* Relational databases: MySQL 8.0, PostgreSQL 13
+* Relational databases: SQLite 3.50.4,MySQL 8.0, PostgreSQL 13
 
 * NoSQL databases (if applicable): MongoDB 4.4
 
-* Backend support for frameworks such as Node.js, Laravel (PHP), or Django (Python)
+* Backend support for frameworks such as Node.js, Laravel (PHP),  Django (Python),Flask (python)
 
 ### 2.3.5 Network Requirements
 * Requires a stable internet connection (minimum 5 Mbps recommended).
@@ -179,11 +179,11 @@ This section identifies the limitations that may affect the software's developme
 
 ### 2.4.1 Technical Constraints
 
-* The system must be developed using Python for backend development with the Django REST Framework.
+* The system must be developed using Python for backend development with the Flask Framework.
 
 * JavaScript and React for the frontend user interface.
 
-* PostgreSQL will be used as the primary database.
+* SQLite will be used as the primary database.
 
 * Only standard RESTful API architecture will be followed for system integration.
 
