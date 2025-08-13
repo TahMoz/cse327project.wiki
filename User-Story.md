@@ -21,3 +21,36 @@ Acceptance Criteria:
 - On confirming the order, the system saves order data to the database.
 - I receive an order confirmation page.
 - The cart is cleared after the order is placed successfully.
+
+
+# Title: Admin – View All Orders
+As an admin, I want to view a list of all customer orders, so that I can monitor sales, track deliveries, and handle customer inquiries.
+
+Acceptance Criteria:
+
+* I can log in as an admin and navigate to the “All Orders” page.
+
+* I can see an order list with Order ID, Customer Name, Date, Total Amount, Order Status.
+
+* I can click on any order to see its detailed products, quantities, and prices.
+
+* Orders should be sorted by most recent first by default.
+
+* I can search/filter orders by customer name, date, or status.
+
+# Title: Product Review and Rating System
+As a customer, I want to leave reviews and ratings for products I purchased, so that I can share my feedback and help other customers make informed decisions.
+
+Acceptance Criteria:
+
+* I can only review products that I have purchased.
+
+* I can leave a text review and a rating (1 to 5 stars) for a product.
+
+* I can edit or delete my review later.
+
+* Product pages display an average rating based on all reviews.
+
+* Reviews should show customer name, date, rating, and review text.
+
+* Admin can remove inappropriate reviews.
