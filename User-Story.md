@@ -54,3 +54,25 @@ Acceptance Criteria:
 * Reviews should show customer name, date, rating, and review text.
 
 * Admin can remove inappropriate reviews.
+
+# Title:  Product Listing and Product Search
+
+**As an admin:**
+
+ *  I want to add, edit, and delete products so that I can keep the catalog up to date.
+ *   I want to view all customer orders so that I can manage and fulfill them.
+
+**As a customer:**
+
+* I want to browse the product catalog so that I can explore available items.
+
+* I want to filter and search for products so that I can quickly find what I’m looking for.
+
+* I want to view detailed product information so that I can decide whether to buy it.
+
+* I want to add products to my cart so that I can purchase multiple items in one order.
+
+* I want to checkout and place an order so that I can complete my purchase.
+
+* I want to receive confirmation of my order so that I know it was placed successfully.
+
