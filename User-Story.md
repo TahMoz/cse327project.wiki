@@ -1,4 +1,4 @@
-**Title: Add to Cart**
+# Title: Add to Cart
 
 As a customer, I want to add products to my shopping cart and remove them if needed, So that I can manage the items I want to purchase before placing an order.
 
@@ -10,7 +10,7 @@ Acceptance Criteria:
 - I can remove any product from the cart if I change my mind.
 - The cart updates automatically when a product is removed.
 
-**Title: Checkout and place an order**
+# Title: Checkout and place an order
 
 As a customer, I want to review my cart and place an order with my address and payment details, so that I can complete the purchase of my selected items.
 
